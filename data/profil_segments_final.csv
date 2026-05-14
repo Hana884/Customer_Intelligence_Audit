@@ -1,0 +1,5 @@
+"Segment","N","Pct","Income_Moy","Income_Med","TotalSpent_Moy","TotalPurchases_Moy","Recency_Moy","Age_Moy","TotalChildren_Moy","WebVisits_Moy","Campaigns_Moy","Response_Rate"
+"VIP",496,22.2,78252,77615,1389,20,50.3,57.3,0.09,2.3,0.72,27.4
+"Réguliers Actifs",626,28,60780,61012,854,21.9,47.2,61.3,1.07,5.6,0.33,14.2
+"Occasionnels",477,21.3,41936,42473,130,9.4,51.6,62.8,1.88,6.1,0.1,7.3
+"Clients à Risque",640,28.6,30440,30472,112,8,48.2,48.9,0.81,6.9,0.09,11.6

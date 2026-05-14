@@ -1,0 +1,26 @@
+{
+    "id": "E027F52A",
+    "path": "~/Customer_Intelligence_Audits/code.R",
+    "project_path": null,
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": true,
+    "created": 1778755814066.0,
+    "source_on_save": true,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "1430,0",
+        "scrollLine": "1414"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1778757410,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1778763684508,
+    "read_only": false,
+    "read_only_alternatives": []
+}

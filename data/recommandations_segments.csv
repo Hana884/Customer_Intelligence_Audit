@@ -1,0 +1,5 @@
+"Segment","Priorite","Actions_CRM","Budget_Marketing","KPI_Cible"
+"VIP","HAUTE — Fidélisation","Programme VIP, offres exclusives, account manager dédié","Élevé — ROI garanti","Taux rétention, panier moyen"
+"Réguliers Actifs","HAUTE — Développement","Cross-selling, upselling, campagnes de fidélité","Moyen-élevé — Fort potentiel","Fréquence achat, LTV"
+"Occasionnels","MOYENNE — Activation","Relances email, promotions ciblées, contenu personnalisé","Moyen — À optimiser","Taux réactivation, Recency"
+"Clients à Risque","HAUTE — Réactivation","Offres agressives, campagnes win-back, analyse churn","Faible à moyen — Risque élevé","Taux retour, taux churn"
